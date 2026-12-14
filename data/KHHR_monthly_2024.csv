@@ -1,0 +1,13 @@
+time,mean_temp_c,mean_daily_max_temp_c,mean_daily_min_temp_c,mean_slp_hpa,mean_rh_pct,precip_mm,mean_visibility_km,mean_wind_kmh,mean_daily_max_sustained_wind_kmh,rain_days,snow_days,thunderstorm_days,fog_days,station,source_url
+2024-01-01,14.3,20.1,9.9,1018.1,62.0,47.99,14.3,4.9,17.8,6,0,0,1,KHHR,https://en.tutiempo.net/climate/01-2024/ws-722956.html
+2024-02-01,14.2,18.8,10.5,1017.1,71.7,191.78,14.5,7.3,21.6,14,0,0,0,KHHR,https://en.tutiempo.net/climate/02-2024/ws-722956.html
+2024-03-01,14.9,19.6,11.3,1015.8,67.7,74.16,15.4,8.7,23.9,10,0,1,0,KHHR,https://en.tutiempo.net/climate/03-2024/ws-722956.html
+2024-04-01,15.6,20.6,12.1,1016.0,65.9,14.47,15.1,9.1,24.8,3,0,0,1,KHHR,https://en.tutiempo.net/climate/04-2024/ws-722956.html
+2024-05-01,16.7,20.1,14.5,1014.1,70.5,2.29,15.6,9.5,21.5,2,0,0,0,KHHR,https://en.tutiempo.net/climate/05-2024/ws-722956.html
+2024-06-01,19.3,23.7,16.6,1011.6,71.8,0.0,15.1,9.1,20.9,1,0,0,0,KHHR,https://en.tutiempo.net/climate/06-2024/ws-722956.html
+2024-07-01,20.9,25.3,18.1,1012.7,72.9,0.0,14.5,9.2,20.4,2,0,0,0,KHHR,https://en.tutiempo.net/climate/07-2024/ws-722956.html
+2024-08-01,22.0,27.4,18.7,1013.7,70.4,0.0,15.5,8.4,20.5,5,0,0,0,KHHR,https://en.tutiempo.net/climate/08-2024/ws-722956.html
+2024-09-01,21.1,25.4,18.3,1010.7,75.1,0.0,14.8,8.5,21.3,1,0,0,0,KHHR,https://en.tutiempo.net/climate/09-2024/ws-722956.html
+2024-10-01,18.8,24.5,15.4,1014.4,74.2,0.0,12.4,6.4,18.9,2,0,0,4,KHHR,https://en.tutiempo.net/climate/10-2024/ws-722956.html
+2024-11-01,15.9,22.7,11.0,1016.3,41.7,0.0,15.1,5.1,17.6,6,0,0,0,KHHR,https://en.tutiempo.net/climate/11-2024/ws-722956.html
+2024-12-01,14.2,20.7,9.6,1019.4,70.1,1.01,12.4,3.6,14.1,9,0,0,8,KHHR,https://en.tutiempo.net/climate/12-2024/ws-722956.html
